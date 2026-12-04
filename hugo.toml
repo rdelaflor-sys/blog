@@ -22,6 +22,9 @@ enableEmoji = false
   [params.homeInfoParams]
     Title = "Raúl de la Flor"
   [[params.socialIcons]]
+    name = "linkedin"
+    url = "https://www.linkedin.com/in/raul-de-la-flor-valls-904a6448/"
+  [[params.socialIcons]]
     name = "rss"
     url = "index.xml"
 
