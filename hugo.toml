@@ -10,7 +10,7 @@ enableEmoji = false
 
 [params]
   env = "production"
-  defaultTheme = "auto"
+  defaultTheme = "dark"
   ShowReadingTime = true
   ShowPostNavLinks = true
   ShowBreadCrumbs = false
