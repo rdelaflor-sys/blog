@@ -12,7 +12,7 @@ With vSAN, vSphere HA doesn't behave the way it does with an array. Keep the def
 What I always check:
 
 - Network: HA heartbeats run over the vSAN network. To change that network, disable HA first and re-enable it afterwards.
-- Isolation address: don't leave the Management gateway. Set `das.isolationaddress0` to an IP that answers on the vSAN network, and `das.usedefaultisolationaddress`=false.
+- Isolation address: don't leave the Management gateway. Set `das.isolationaddress0` to an IP that answers on the vSAN network, and `das.usedefaultisolationaddress=false`.
 - Heartbeat datastores: the vSAN datastore can't be used. With no other shared storage, HA relies on the network alone.
 - Response for Host Isolation: “Power off and restart VMs”. An isolated host loses access to vSAN objects, so its VMs can't keep writing.
 - Trigger an isolation before go-live and walk through the whole sequence: what HA does, what vSAN does and where the VMs restart.

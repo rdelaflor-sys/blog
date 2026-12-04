@@ -12,7 +12,7 @@ En un cluster vSAN, vSphere HA no funciona igual que con cabina. Si dejas los va
 Lo que reviso siempre:
 
 - Red: los heartbeats de HA van por la red de vSAN. Para cambiar esa red, desactiva HA antes y vuelve a activarlo después.
-- Isolation address: no dejes la puerta de enlace por defecto. Pon `das.isolationaddress0` con una IP que responda en la red de vSAN y configura `das.usedefaultisolationaddress`=false.
+- Isolation address: no dejes la puerta de enlace por defecto. Pon `das.isolationaddress0` con una IP que responda en la red de vSAN y configura `das.usedefaultisolationaddress=false`.
 - Heartbeat datastores: el datastore vSAN no vale. Si no hay otro almacenamiento compartido, HA depende solo de la red.
 - Response for Host Isolation: «Power off and restart VMs». El host aislado pierde el acceso a los objetos de vSAN y sus VMs no pueden seguir escribiendo.
 - Provoca un aislamiento antes de pasar a producción y revisa la secuencia completa: qué hace HA, qué hace vSAN y dónde arrancan las VMs.
