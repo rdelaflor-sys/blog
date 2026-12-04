@@ -5,7 +5,9 @@ translationKey: "about"
 ShowReadingTime: false
 ---
 
-I'm Raúl, a **VMware TAM (Technical Adoption Manager) at Broadcom**, based in Spain. I help customers get the most out of what they already have: VMware Cloud Foundation, vSphere, vSAN, NSX and disaster recovery.
+{{< figure src="raul.jpg" alt="Raúl de la Flor Valls" class="foto-autor" >}}
+
+I'm Raúl de la Flor Valls, a **VMware TAM (Technical Adoption Manager) at Broadcom**, based in Spain. I help customers get the most out of what they already have: VMware Cloud Foundation, vSphere, vSAN, NSX and disaster recovery.
 
 On this blog I write about:
 
