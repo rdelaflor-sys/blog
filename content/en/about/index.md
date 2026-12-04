@@ -1,6 +1,5 @@
 ---
 title: "About"
-url: "/about/"
 translationKey: "about"
 ShowReadingTime: false
 ---

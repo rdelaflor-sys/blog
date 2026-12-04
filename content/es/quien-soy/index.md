@@ -1,6 +1,5 @@
 ---
 title: "Quién soy"
-url: "/quien-soy/"
 translationKey: "about"
 ShowReadingTime: false
 ---
