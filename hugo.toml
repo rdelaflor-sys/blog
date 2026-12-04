@@ -1,0 +1,74 @@
+baseURL = "https://rdelaflor-sys.github.io/blog/"
+title = "Raúl de la Flor"
+theme = "PaperMod"
+defaultContentLanguage = "es"
+enableRobotsTXT = true
+enableEmoji = false
+
+[pagination]
+  pagerSize = 10
+
+[params]
+  env = "production"
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = false
+  ShowCodeCopyButtons = true
+  ShowToc = false
+  ShowShareButtons = false
+  ShowRssButtonInSectionTermList = true
+  hideFooter = false
+  [params.homeInfoParams]
+    Title = "Raúl de la Flor"
+  [[params.socialIcons]]
+    name = "rss"
+    url = "index.xml"
+
+[languages]
+  [languages.es]
+    languageName = "Español"
+    contentDir = "content/es"
+    weight = 1
+    [languages.es.params]
+      description = "VMware Cloud Foundation, vSphere, vSAN y lo que voy aprendiendo en casa."
+      [languages.es.params.homeInfoParams]
+        Content = "TAM de VMware en Broadcom. Escribo sobre VMware Cloud Foundation, vSphere y vSAN, y sobre lo que voy aprendiendo en casa: home lab e IA local.\n\n*Las opiniones son mías y no representan a Broadcom.*"
+    [[languages.es.menus.main]]
+      name = "Artículos"
+      url = "posts/"
+      weight = 10
+    [[languages.es.menus.main]]
+      name = "Etiquetas"
+      url = "tags/"
+      weight = 20
+    [[languages.es.menus.main]]
+      name = "Quién soy"
+      url = "quien-soy/"
+      weight = 30
+  [languages.en]
+    languageName = "English"
+    contentDir = "content/en"
+    weight = 2
+    [languages.en.params]
+      description = "VMware Cloud Foundation, vSphere, vSAN and what I'm learning at home."
+      [languages.en.params.homeInfoParams]
+        Content = "VMware TAM at Broadcom. I write about VMware Cloud Foundation, vSphere and vSAN, and about what I'm learning at home: home lab and local AI.\n\n*Opinions are my own and do not represent Broadcom.*"
+    [[languages.en.menus.main]]
+      name = "Posts"
+      url = "posts/"
+      weight = 10
+    [[languages.en.menus.main]]
+      name = "Tags"
+      url = "tags/"
+      weight = 20
+    [[languages.en.menus.main]]
+      name = "About"
+      url = "about/"
+      weight = 30
+
+[outputs]
+  home = ["HTML", "RSS"]
+
+[markup.goldmark.renderer]
+  unsafe = false
