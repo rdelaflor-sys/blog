@@ -16,3 +16,5 @@ On this blog I write about:
 Many posts start as something I share on [LinkedIn](https://www.linkedin.com/in/raul-de-la-flor-valls-904a6448/), here with more room and full-size diagrams.
 
 *Opinions on this blog are my own and do not represent Broadcom. I only use public information.*
+
+*Privacy: this blog uses no cookies. Visits are counted with Cloudflare Web Analytics, which only keeps aggregate data (page views, country, referrer) and does not identify you.*

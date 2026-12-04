@@ -16,3 +16,5 @@ En este blog escribo:
 Muchos artículos salen de lo que publico en [LinkedIn](https://www.linkedin.com/in/raul-de-la-flor-valls-904a6448/), con algo más de espacio y los diagramas a tamaño completo.
 
 *Las opiniones de este blog son mías y no representan a Broadcom. Solo uso información pública.*
+
+*Privacidad: el blog no usa cookies. Cuento las visitas con Cloudflare Web Analytics, que solo guarda datos agregados (páginas vistas, país, de dónde llegas) sin identificarte.*
