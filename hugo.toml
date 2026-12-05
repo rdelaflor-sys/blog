@@ -1,77 +1,122 @@
 baseURL = "https://rdelaflor.com/"
 title = "Raúl de la Flor Valls"
-theme = "PaperMod"
-defaultContentLanguage = "es"
+theme = "stack"
 enableRobotsTXT = true
+defaultContentLanguage = "es"
+titleCaseStyle = "none"
 enableEmoji = false
-
 [pagination]
   pagerSize = 10
-
-[params]
-  env = "production"
-  defaultTheme = "dark"
-  ShowReadingTime = true
-  ShowPostNavLinks = true
-  ShowBreadCrumbs = false
-  ShowCodeCopyButtons = true
-  ShowToc = false
-  ShowShareButtons = false
-  ShowRssButtonInSectionTermList = true
-  hideFooter = false
-  [params.homeInfoParams]
-    Title = "Raúl de la Flor Valls"
-  [[params.socialIcons]]
-    name = "linkedin"
-    url = "https://www.linkedin.com/in/raul-de-la-flor-valls-904a6448/"
-  [[params.socialIcons]]
-    name = "rss"
-    url = "index.xml"
-
-[languages]
-  [languages.es]
-    languageName = "Español"
-    contentDir = "content/es"
-    weight = 1
-    [languages.es.params]
-      description = "VMware Cloud Foundation, vSphere, vSAN y lo que voy aprendiendo en casa."
-      [languages.es.params.homeInfoParams]
-        Content = "TAM de VMware en Broadcom. Escribo sobre VMware Cloud Foundation, vSphere y vSAN, y sobre lo que voy aprendiendo en casa: home lab e IA local.\n\n*Las opiniones son mías y no representan a Broadcom.*"
-    [[languages.es.menus.main]]
-      name = "Artículos"
-      url = "posts/"
-      weight = 10
-    [[languages.es.menus.main]]
-      name = "Etiquetas"
-      url = "tags/"
-      weight = 20
-    [[languages.es.menus.main]]
-      name = "Quién soy"
-      url = "quien-soy/"
-      weight = 30
-  [languages.en]
-    languageName = "English"
-    contentDir = "content/en"
-    weight = 2
-    [languages.en.params]
-      description = "VMware Cloud Foundation, vSphere, vSAN and what I'm learning at home."
-      [languages.en.params.homeInfoParams]
-        Content = "VMware TAM at Broadcom. I write about VMware Cloud Foundation, vSphere and vSAN, and about what I'm learning at home: home lab and local AI.\n\n*Opinions are my own and do not represent Broadcom.*"
-    [[languages.en.menus.main]]
-      name = "Posts"
-      url = "posts/"
-      weight = 10
-    [[languages.en.menus.main]]
-      name = "Tags"
-      url = "tags/"
-      weight = 20
-    [[languages.en.menus.main]]
-      name = "About"
-      url = "about/"
-      weight = 30
-
 [outputs]
   home = ["HTML", "RSS"]
-
+[params]
+  mainSections = ["posts"]
+  rssFullContent = true
+  favicon = "/favicon.svg"
+  [params.footer]
+    since = 2026
+  [params.sidebar]
+    avatar = "img/avatar.jpg"
+  [params.article]
+    toc = true
+    readingTime = true
+    [params.article.list]
+      showTags = true
+  [params.widgets]
+    homepage = [
+      { type = "search" },
+      { type = "tag-cloud", params = { limit = 12 } },
+    ]
+    page = [{ type = "toc" }]
+  [params.colorScheme]
+    toggle = true
+    default = "light"
+  [params.comments]
+    enabled = false
 [markup.goldmark.renderer]
   unsafe = false
+[languages]
+  [languages.es]
+    label = "Español"
+    contentDir = "content/es"
+    weight = 1
+    [languages.es.params.sidebar]
+      subtitle = "TAM de VMware en Broadcom. VCF, vSphere, vSAN y lo que aprendo en casa: home lab e IA local. Opiniones mías."
+    [[languages.es.menus.main]]
+      name = "Inicio"
+      url = "/"
+      weight = 1
+      [languages.es.menus.main.params]
+        icon = "home"
+    [[languages.es.menus.main]]
+      name = "Quién soy"
+      url = "/quien-soy/"
+      weight = 2
+      [languages.es.menus.main.params]
+        icon = "user"
+    [[languages.es.menus.main]]
+      name = "Etiquetas"
+      url = "/tags/"
+      weight = 3
+      [languages.es.menus.main.params]
+        icon = "tag"
+    [[languages.es.menus.main]]
+      name = "Buscar"
+      url = "/buscar/"
+      weight = 4
+      [languages.es.menus.main.params]
+        icon = "search"
+    [[languages.es.menus.social]]
+      identifier = "linkedin"
+      name = "LinkedIn"
+      url = "https://www.linkedin.com/in/raul-de-la-flor-valls-904a6448/"
+      [languages.es.menus.social.params]
+        icon = "brand-linkedin"
+    [[languages.es.menus.social]]
+      identifier = "rss"
+      name = "RSS"
+      url = "/index.xml"
+      [languages.es.menus.social.params]
+        icon = "rss"
+  [languages.en]
+    label = "English"
+    contentDir = "content/en"
+    weight = 2
+    [languages.en.params.sidebar]
+      subtitle = "VMware TAM at Broadcom. VCF, vSphere, vSAN and what I learn at home: home lab and local AI. Opinions are my own."
+    [[languages.en.menus.main]]
+      name = "Home"
+      url = "/en/"
+      weight = 1
+      [languages.en.menus.main.params]
+        icon = "home"
+    [[languages.en.menus.main]]
+      name = "About"
+      url = "/en/about/"
+      weight = 2
+      [languages.en.menus.main.params]
+        icon = "user"
+    [[languages.en.menus.main]]
+      name = "Tags"
+      url = "/en/tags/"
+      weight = 3
+      [languages.en.menus.main.params]
+        icon = "tag"
+    [[languages.en.menus.main]]
+      name = "Search"
+      url = "/en/search/"
+      weight = 4
+      [languages.en.menus.main.params]
+        icon = "search"
+    [[languages.en.menus.social]]
+      identifier = "linkedin"
+      name = "LinkedIn"
+      url = "https://www.linkedin.com/in/raul-de-la-flor-valls-904a6448/"
+      [languages.en.menus.social.params]
+        icon = "brand-linkedin"
+    [[languages.en.menus.social]]
+      identifier = "rss"
+      name = "RSS"
+      url = "/en/index.xml"
+      [languages.en.menus.social.params]
+        icon = "rss"

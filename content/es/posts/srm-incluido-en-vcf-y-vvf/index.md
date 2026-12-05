@@ -2,6 +2,7 @@
 title: "SRM ya viene incluido en VCF y VVF: tres formas de replicar y casos de uso"
 date: 2026-12-02T17:09:55+01:00
 translationKey: "srm-incluido-en-vcf-y-vvf"
+image: "diagrama.png"
 tags: [VMware, VCF, SRM, DisasterRecovery, vSAN]
 ---
 

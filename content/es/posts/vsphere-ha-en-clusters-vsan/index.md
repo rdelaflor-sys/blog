@@ -2,6 +2,7 @@
 title: "vSphere HA en clusters vSAN: qué cambia y qué reviso siempre"
 date: 2026-12-04T13:09:14+01:00
 translationKey: "vsphere-ha-en-clusters-vsan"
+image: "diagrama.png"
 tags: [VMware, vSAN, vSphere, VCF]
 ---
 

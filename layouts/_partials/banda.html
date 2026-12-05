@@ -1,0 +1,24 @@
+{{- /* Banda discreta con el logo (terminal + nombre + cursor), en todas las páginas */ -}}
+<header class="banda">
+    <a class="banda-logo" href="{{ "/" | relLangURL }}" aria-label="{{ site.Title }}">
+        <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true">
+            <rect width="44" height="44" rx="8" fill="#1f2937"/>
+            <path d="M8 0h28a8 8 0 0 1 8 8v1H0V8a8 8 0 0 1 8-8z" fill="#374151"/>
+            <circle cx="7" cy="5" r="1.6" fill="#f87171"/><circle cx="12" cy="5" r="1.6" fill="#fbbf24"/><circle cx="17" cy="5" r="1.6" fill="#34d399"/>
+            <path d="M8 22l6 5-6 5" stroke="#2dd4bf" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M17 33h9" stroke="#2dd4bf" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+        <span class="banda-nombre">rdelaflor<span>.com</span><i class="banda-cursor"></i></span>
+    </a>
+    <svg class="banda-red" viewBox="0 0 240 44" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.2" fill="none">
+            <path d="M10 30 L60 14 L110 28 L160 10 L210 24 L235 16"/>
+            <path d="M60 14 L80 36 L110 28 M160 10 L180 34 L210 24"/>
+        </g>
+        <g fill="currentColor">
+            <circle cx="10" cy="30" r="3"/><circle cx="60" cy="14" r="3"/><circle cx="110" cy="28" r="3"/>
+            <circle cx="160" cy="10" r="3"/><circle cx="210" cy="24" r="3"/><circle cx="235" cy="16" r="2.5"/>
+            <circle cx="80" cy="36" r="2.5"/><circle cx="180" cy="34" r="2.5"/>
+        </g>
+    </svg>
+</header>

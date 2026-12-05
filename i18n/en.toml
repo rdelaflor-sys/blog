@@ -1,0 +1,13 @@
+[list.page]
+    one   = "{{ .Count }} post"
+    other = "{{ .Count }} posts"
+[list.subsection]
+    one   = "Tag"
+    other = "Tags"
+[search]
+    title       = "Search"
+    placeholder = "Type something..."
+    resultTitle = "#PAGES_COUNT posts (#TIME_SECONDS s)"
+[rf.etiquetas]
+    one   = "{{ .Count }} tag"
+    other = "{{ .Count }} tags"

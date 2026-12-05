@@ -1,0 +1,13 @@
+[list.page]
+    one   = "{{ .Count }} artículo"
+    other = "{{ .Count }} artículos"
+[list.subsection]
+    one   = "Etiqueta"
+    other = "Etiquetas"
+[search]
+    title       = "Buscar"
+    placeholder = "Escribe algo..."
+    resultTitle = "#PAGES_COUNT artículos (#TIME_SECONDS s)"
+[rf.etiquetas]
+    one   = "{{ .Count }} etiqueta"
+    other = "{{ .Count }} etiquetas"
