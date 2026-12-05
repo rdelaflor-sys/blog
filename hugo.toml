@@ -41,7 +41,9 @@ enableEmoji = false
     contentDir = "content/es"
     weight = 1
     [languages.es.params.sidebar]
-      subtitle = "TAM de VMware en Broadcom. VCF, vSphere, vSAN y lo que aprendo en casa: home lab e IA local. Opiniones mías."
+      subtitle = "Ayudo a clientes a sacar partido a VMware Cloud Foundation. En casa, cacharreo con mi home lab y con IA local."
+    [languages.es.params.footer]
+      customText = "Las opiniones de este blog son mías y no representan ni vinculan a Broadcom."
     [[languages.es.menus.main]]
       name = "Inicio"
       url = "/"
@@ -83,7 +85,9 @@ enableEmoji = false
     contentDir = "content/en"
     weight = 2
     [languages.en.params.sidebar]
-      subtitle = "VMware TAM at Broadcom. VCF, vSphere, vSAN and what I learn at home: home lab and local AI. Opinions are my own."
+      subtitle = "I help customers get the most out of VMware Cloud Foundation. At home, I tinker with my home lab and local AI."
+    [languages.en.params.footer]
+      customText = "Opinions on this blog are my own and do not represent or bind Broadcom."
     [[languages.en.menus.main]]
       name = "Home"
       url = "/en/"
