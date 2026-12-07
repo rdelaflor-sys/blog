@@ -1,5 +1,6 @@
 ---
 title: "vSphere HA en clusters vSAN: qué cambia y qué reviso siempre"
+description: "vSphere HA en vSAN: red de heartbeats, isolation address, heartbeat datastores y respuesta ante aislamiento. Lo que reviso antes de producción."
 date: 2026-12-04T13:09:14+01:00
 translationKey: "vsphere-ha-en-clusters-vsan"
 image: "diagrama.png"

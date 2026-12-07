@@ -1,5 +1,6 @@
 ---
 title: "VCF Automation: from a demo catalog to one teams use every day"
+description: "VCF Automation: going from a demo to a catalog teams use every day, with complete VMs, Day-2 actions and blueprints with Salt, Ansible and Terraform."
 date: 2026-12-07T13:33:09+01:00
 translationKey: "catalogo-vcf-automation-uso-diario"
 image: "diagrama.png"

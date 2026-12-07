@@ -1,5 +1,6 @@
 ---
 title: "SRM is now included in VCF and VVF: three ways to replicate and use cases"
+description: "SRM is now included in VCF and VVF: the three replication options (vSphere Replication, vSAN, array-based with SRA) and DR use cases."
 date: 2026-12-02T17:09:55+01:00
 translationKey: "srm-incluido-en-vcf-y-vvf"
 image: "diagrama.png"

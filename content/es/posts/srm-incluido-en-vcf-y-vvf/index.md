@@ -1,5 +1,6 @@
 ---
 title: "SRM ya viene incluido en VCF y VVF: tres formas de replicar y casos de uso"
+description: "SRM viene incluido en VCF y VVF: las tres formas de replicar (vSphere Replication, vSAN y cabina con SRA) y casos de uso de DR."
 date: 2026-12-02T17:09:55+01:00
 translationKey: "srm-incluido-en-vcf-y-vvf"
 image: "diagrama.png"

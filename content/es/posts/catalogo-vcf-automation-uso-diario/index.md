@@ -1,5 +1,6 @@
 ---
 title: "VCF Automation: del catálogo de demo al catálogo que los equipos usan a diario"
+description: "VCF Automation: cómo pasar de la demo a un catálogo que se usa a diario, con VMs completas, acciones Day-2 y blueprints con Salt, Ansible y Terraform."
 date: 2026-12-07T13:33:09+01:00
 translationKey: "catalogo-vcf-automation-uso-diario"
 image: "diagrama.png"

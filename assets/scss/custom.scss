@@ -31,3 +31,6 @@ mark { background: rgba(59, 130, 246, .28); color: inherit; border-radius: 3px; 
 
 /* Foto redonda en Quién soy */
 .foto-autor img { width: 180px; height: 180px; border-radius: 50%; object-fit: cover; margin: 0 auto 1.5rem; display: block; }
+
+/* La descripción (front matter «description») es para buscadores y redes: no se muestra como subtítulo */
+.article-subtitle { display: none; }
