@@ -1,6 +1,6 @@
 ---
-title: "Continuous vSphere hardening with Security Posture Management and Salt in VCF 9.1"
-description: "Security Posture Management and Salt in VCF 9.1: how to assess, review and remediate ESX host and vCenter hardening continuously and safely."
+title: "vSphere hardening with Security Posture Management and Salt in VCF 9.1"
+description: "Security Posture Management and Salt in VCF 9.1: how to assess on a schedule, review and remediate the hardening of ESX hosts and vCenter."
 date: 2026-12-22T09:37:12+01:00
 translationKey: "hardening-vsphere-continuo-vcf-9-1"
 image: "diagrama.png"
@@ -29,6 +29,6 @@ What usually holds teams back isn't the tooling. It's the fear that an automatic
 
 How do you check it today, and how often? Which setting do you see lost most often after an upgrade? Would you auto-remediate or just alert?
 
-The official documentation explains how to assess and remediate with Security Posture Management: https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-1/security-and-compliance/security-posture-management/compliance-assessment-and-reporting-using-security-posture-`management.html`
+The official documentation explains how to assess and remediate with Security Posture Management: https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-1/security-and-compliance/security-posture-management/compliance-assessment-and-reporting-using-security-posture-management.html
 
 And if you want to see the Salt API behind it, there's an NTP example on the VCF blog: https://blogs.vmware.com/cloud-foundation/2026/11/25/using-the-salt-api-behind-vcf-security-posture-management/

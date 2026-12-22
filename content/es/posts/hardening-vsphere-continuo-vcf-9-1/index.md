@@ -1,6 +1,6 @@
 ---
-title: "Hardening de vSphere continuo con Security Posture Management y Salt en VCF 9.1"
-description: "Security Posture Management y Salt en VCF 9.1: cómo evaluar, ver y corregir el hardening de hosts ESX y vCenter de forma continua y segura."
+title: "Hardening de vSphere con Security Posture Management y Salt en VCF 9.1"
+description: "Security Posture Management y Salt en VCF 9.1: cómo evaluar de forma periódica, ver y corregir el hardening de hosts ESX y vCenter."
 date: 2026-12-22T09:37:12+01:00
 translationKey: "hardening-vsphere-continuo-vcf-9-1"
 image: "diagrama.png"
@@ -29,6 +29,6 @@ Lo que suele frenar no es la herramienta. Es el miedo a que una corrección auto
 
 ¿Cómo lo comprobáis hoy y cada cuánto? ¿Qué ajuste veis que se pierde más después de una actualización? ¿Corregiríais de forma automática o solo avisaríais?
 
-La documentación oficial explica cómo evaluar y corregir con Security Posture Management: https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-1/security-and-compliance/security-posture-management/compliance-assessment-and-reporting-using-security-posture-`management.html`
+La documentación oficial explica cómo evaluar y corregir con Security Posture Management: https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-1/security-and-compliance/security-posture-management/compliance-assessment-and-reporting-using-security-posture-management.html
 
 Y si queréis ver la API de Salt que hay detrás, en el blog de VCF hay un ejemplo con NTP: https://blogs.vmware.com/cloud-foundation/2026/11/25/using-the-salt-api-behind-vcf-security-posture-management/
